@@ -1,0 +1,73 @@
+#EXTM3U
+
+#EXTINF:0 ,Maharbawdi
+https://live.pyoneplay.com/live/01m2tfrqkdceydf6g6f48pdrmn/index.m3u8
+
+#EXTINF:0 ,MRTV-4 HD
+https://live.pyoneplay.com/live/01m2sn12yc6v2enx392qj2ekqt/index.m3u8
+
+#EXTINF:0 ,Channel 7
+https://live.pyoneplay.com/live/01m2sr3kyn6bztz3xk02w3t7pn/index.m3u8
+
+#EXTINF:-1,MWD 
+http://203.81.84.130/hls/mwd/index.m3u8
+
+#EXTINF:-1,MWD Variety 
+http://203.81.84.130/hls/mwd_variety/index.m3u8
+
+#EXTINF:-1,ကလေး TV
+http://203.81.84.130/hls/mwd_serie/index.m3u8
+
+#EXTINF:-1,Golden Land
+http://203.81.84.130/hls/mwd_document/index.m3u8
+
+#EXTINF:-1,MWD EKS 
+http://203.81.84.130/hls/mwd_movie/index.m3u8
+
+#EXTINF:-1,MRTV
+https://mrtvott.com/cache/MRTV-HD/master.m3u8
+
+
+#EXTINF:-1,MRTV NEWS
+https://mrtvott.com/bf880911fed1f9b970d0e1a094b7e7fd---/cache/MRTV-NEWS-HD/m3u8/cache_MRTV-NEWS-HD_m3u8_hls_m3u8_MRTV-NEWS-HD-TS-M.m3u8
+
+#EXTINF:-1,MITV
+https://mrtvott.com/bf880911fed1f9b970d0e1a094b7e7fd---/cache/MITV/master.m3u8
+
+#EXTINF:-1,Hluttaw
+https://mrtvott.com/bf880911fed1f9b970d0e1a094b7e7fd---/cache/MRTV-HLUTTAW/m3u8/cache_MRTV-HLUTTAW_m3u8_hls_m3u8_MRTV-HLUTTAW-TS-H.m3u8
+
+#EXTINF:-1,Channel B
+http://203.81.84.130/hls/mwd_family/index.m3u8
+#EXTINF:241 ,Channel K
+-https://d3cs5y5559s57s.cloudfront.net/live/channelk.m3u8
+#EXTINF:0 ,Fortune
+-http://59nyq69ndwap-hls-live.5centscdn.com/myanmar/fortune.stream/playlist.m3u8
+#EXTINF:0 ,MNTV
+-http://l1-xl1.myanmarnet.com/relay/mntv/ch1/stream.m3u8
+#EXTINF:0 ,Cookies Asia
+-https://d2p9n7qazh0vue.cloudfront.net/lt/ngrp:c2c4c9be-de30-4059-a430-dac9ed238eac_service/playlist.m3u8
+
+#EXTINF:-1,mntv 
+-http://l1-xl1.myanmarnet.com/relay/mntv/ch1/stream.m3u8
+#EXTINF:-1,Mizzima TV
+-http://220.158.149.28:8180/TV00000000000000000170@HHZT?checkedby:iptvcat.com
+
+#EXTINF:-1,,ANTV
+-http://210.210.155.35/session/c8c106d6-beca-11ea-aa3d-8652b120e626/qwr9ew/s/s07/index.m3u8
+
+#EXTINF:-1,DVB
+-https://59nyq69ndwap-hls-live.5centscdn.com/myanmar/dvb.stream/playlist.m3u8
+
+
+
+
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="http://adultiptv.net/lists/logo.png" group-title="XXX",AdultIPTV.net Brunette
+http://cdn.adultiptv.net/brunette.m3u8
+
+
+
+
+
+
