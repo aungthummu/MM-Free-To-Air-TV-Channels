@@ -50,7 +50,7 @@ https://live-stream.dvb.no/hls/stream_high/index.m3u8
 https://mrtvott.com/79f6841a1b7e764b5ead2c05209ac2ee---/cache/MRTV-FARMER/m3u8/cache_MRTV-FARMER_m3u8_hls_m3u8_MRTV-FARMER-TS-M.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Fortune%20TV.png",Fortune TV 
-https://streammain.myanmartvchannels.com:8443/website-fortune2-stream/website-fortune2-stream/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvNy8yMDI2IDM6MDE6MDIgUE0maGFzaF92YWx1ZT1weVFtM0Q3ZFc4WXNFTU9pemFLOExBPT0mdmFsaWRtaW51dGVzPTEwJmlkPTE3OTY2NTU2NjI0MTA0NDQ=
+http://103.215.194.93:8282/hls/fortunetv/vmix.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Mahar.png",Mahar
 https://ygncdn.com/live/mahar/360p/chunks.m3u8
