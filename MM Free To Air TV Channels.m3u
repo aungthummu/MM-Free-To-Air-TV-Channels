@@ -18,14 +18,17 @@ http://103.215.194.93:8282/hls/fortunetv/vmix.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/5%20Plus.png",5 Plus
 https://mmtvs.exliatycl.online/5plus/stream.m3u8
 
-#EXTINF:-1,Channel 9
+#EXTINF:-1 tvg-logo"https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Channel%209.png",Channel 9
 https://mmtvs.exliatycl.online/channel9/stream.m3u8
 
-#EXTINF:-1,Channel K
+#EXTINF:-1 tvg-logo"https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Channel%20K.png",Channel K
 https://mmtvs.exliatycl.online/channelk/stream.m3u8
 
-#EXTINF:-1,M Channel
+#EXTINF:-1 tvg-logo"https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/M%20Channel.png",M Channel
 https://mmtvs.exliatycl.online/mchannel/stream.m3u8
+
+#EXTINF:-1,MRTV Sport
+https://mrtvott.com/7d1a20ad00f37d51caa652cb259d10c3---/cache/MRTV-SPORT/m3u8/cache_MRTV-SPORT_m3u8_hls_m3u8_MRTV-SPORT-TS-H.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MWD.png",MWD 
 http://203.81.84.130/hls/mwd/index.m3u8
