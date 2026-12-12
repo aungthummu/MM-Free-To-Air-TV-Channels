@@ -27,7 +27,7 @@ https://mmtvs.exliatycl.online/channelk/stream.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/M%20Channel.png",M Channel
 https://mmtvs.exliatycl.online/mchannel/stream.m3u8
 
-#EXTINF:-1,MRTV Sport
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MRTV%20Sport.png",MRTV Sport
 https://mrtvott.com/7d1a20ad00f37d51caa652cb259d10c3---/cache/MRTV-SPORT/m3u8/cache_MRTV-SPORT_m3u8_hls_m3u8_MRTV-SPORT-TS-H.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MWD.png",MWD 
@@ -127,15 +127,10 @@ https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3
 #EXTINF:-1 tvg-id="FIFAPlusWomen.uk@English",FMP Football
 https://pull.fmp.live/sla/1-6afc73104ffb6ff5c854db72.m3u8?auth_key=1797098522-0-0-b360137135a1050f4f45d6942c13808b
 
-#EXTINF:-1 tvg-id="FIFAPlusWomen.uk@English",k3
-https://streammain.myanmartvchannels.com:8443/website-ytv-stream/website-ytv-stream/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiAxMjoxNzoxMyBQTSZoYXNoX3ZhbHVlPXJEa1I2UW5VQklUWXRuQllrSlB0QkE9PSZ2YWxpZG1pbnV0ZXM9MTAmaWQ9MTc5NzA3NzgzMzE3NjI4NDE=
-
-
-#EXTINF:-1 tvg-id="FIFAPlusWomen.uk@English",k2
-https://streammain.myanmartvchannels.com:8443/website-channel9-stream/website-channel9-stream/chunks.m3u8?nimblesessionid=485&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiAxMjoxMjo1NSBQTSZoYXNoX3ZhbHVlPVZCK1RnMGRZK0VZRVBWdDJic3VXT3c9PSZ2YWxpZG1pbnV0ZXM9MTAmaWQ9MTc5NzA3NzU3NTMwMzEzNTk=
-
 #EXTINF:-1,Uni TV
 https://live.unitvmm.com/live/unitv01/playlist.m3u8
+
+#EXTINF:-1,Created By Aung Thu
 
 
 
