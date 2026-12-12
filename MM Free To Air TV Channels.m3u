@@ -79,32 +79,26 @@ https://ygncdn.com/live/maharesports/360p/chunks.m3u8
 https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
 https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/cb563d19736c6d8d84c23678d9f162ffa65928d80b6c852a6ab454876da64607d1e3b680fd358b785d9f01de6a1a0a080361cf12ce3407c3c76ad91174204213cfcac9229d86170ab5c60c2c3aab016635837209c0790a79dca93d0d8636ba304530e01b615b37c2ec5ca56852db80148b6f4adafb8c2360625f5c98435ee3b24aa3a9e55f108969a3ac4a4e962958e68314c8c94deed3dd469b16d424f116ccc3f4ddd141e0c9ab4591e523f66822405eb1c212a0de54a2c09f7b359d7f2c346f3f8486a68e82b81b25393addead9b075fa69bae1e945a256c96dab4e8d3e9e26991cabf147a3a8f9b02aa7c666a5290311849fc4bcfa2037f70091c6b88d2129cbb57c1d3680e0b5fc7b19b7ddb241ba193cfa9459a5fe04382dd29e559ed28896fdb98e42a6e8abadfbb53258476f0803c908ecca2d931ed476acc104321c6370edcb058ad6821e076b41d0d405940b4ded92cba2cf1e37cf571e58c369cd14503f9b7a3f2aa565d2b20841a56a4a893c36fe18128541f7b765b584d3f70936b0919617a721bffb5a9ca6429a6c3a5810babd790c12022e869c13675a4eca4be0dcddf23758509e90e3ca80026849696d1166edc5e87f9c82c5536d35c941296d71505ad633df67db0f5e136cae3ad6bf02608a162b4eb7f76cbd3bc65a5d09e7922b85339bf380f5fcffb7d27f79a7d9/103/848x480_1686360/index.m3u8
 
-#EXTINF:-1 tvg-id="DisneyChannelEMEA.uk@SD",Disney Channel EMEA (576p)
-http://5.57.74.130/Disney/index.m3u8
 
-#EXTINF:-1 tvg-id="DiscoveryWorld.us@LatinAmerica",Discovery World (1080p)
-http://38.250.174.39:8199/play/a01i/index.m3u8
+
+
 
 #EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us@Panregional",Discovery Channel Latin America (1080p)
 http://45.171.64.30:6060/play/a032/index.m3u8
 
-#EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us@South",Discovery Channel Latin America South
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
+
 
 #EXTINF:-1 tvg-id="DiscoveryChannelMiddleEastAfrica.us@SD",Discovery Channel Middle East & Africa (720p)
 http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
 
-#EXTINF:-1 tvg-id="DiscoveryScienceLatinAmerica.us@SD",Discovery Science Latin America (720p)
-http://45.171.64.30:6060/play/a007/index.m3u8
 
-#EXTINF:-1 tvg-id="DiscoveryWorld.us@LatinAmerica",Discovery World (1080p)
-http://168.196.127.137:6001/play/a097/index.m3u8
+
+
 
 #EXTINF:-1 tvg-id="DiscoveryChannel.us@East",Discovery Channel (1080p)
 http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
 
-#EXTINF:-1 tvg-id="BBCEarth.uk@Czechia",BBC Earth Czechia
-http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8
+
 
 #EXTINF:-1 tvg-id="BBCEarth.uk@Hungary",BBC Earth Hungary
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -128,11 +122,90 @@ https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3
 #EXTINF:-1 tvg-id="FIFAPlusWomen.uk@English",FMP Football
 https://pull.fmp.live/sla/1-6afc73104ffb6ff5c854db72.m3u8?auth_key=1797098522-0-0-b360137135a1050f4f45d6942c13808b
 
-#EXTINF:-1,Uni TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Uni%20TV.png",Uni TV
 https://live.unitvmm.com/live/unitv01/playlist.m3u8
 
-#EXTINF:-1,Discovery World
+#EXTINF:-1,Discovery World 1
 http://168.196.127.137:6001/play/a097/index.m3u8
+
+#EXTINF:-1,Discovery World 2
 http://38.250.174.39:8199/play/a01i/index.m3u8
+
+#EXTINF:-1,Discovery World 3
 http://209.61.12.77:9000/play/a08v/index.m3u8
+
+
+#EXTINF:-1,Discovery Channel
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index__5.m3u8
+
+#EXTINF:-1,Discovery Turbo
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index__5.m3u8
+
+#EXTINF:-1,Paris Premiere
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8
+
+#EXTINF:-1,WildEarth
+https://dqga3jatxofgx.cloudfront.net/WildEarth720.m3u8
+
+
+#EXTINF:-1,Wild TV
+https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476/variant/22100056.m3u8
+
+#EXTINF:-1,Terra Mater WILD
+https://53ff3982.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9UZXJyYU1hdGVyV2lsZF9ITFM/e68071bf-6c71-4cff-bb71-3ddfa2af0365/3.m3u8
+
+#EXTINF:-1,Real Wild
+https://amg00426-littledotstudio-realwildnz-samsungnz-wz0bm.amagi.tv/ts-ap-s1-n1/playlist/amg00426-littledotstudio-realwildnz-samsungnz/y1Y9GXNsbY2EwjZ42fFi_6ZZKNgLbIUqarRUh22mRgfR47aA_TWLeF2fAd5qGgoIA2HPEs40B8PHatkRdCBCE8_KySKdhhcKtcYMLDqrAWY1g3IJwHkKedypPQ2GNrowRTDgG2FbN8LsXKVoUtuAFItvStr7jCNgYl9cmENe47JK9aq3CxPYPfKsSk6RKFjmgxTIyRS-hNdGnxaCcfccm5T32tYT4MmrRZHlI_ZoIkBescISoN5UosCfezWdfyw0bz-EhqaOgrgbJTk63erZsHX6abrh6UWiVsltq06NPp4mmRyr8UejqPmwKqfGZqUpAxGEn8S8-iA39wCRxriNISnLtXwdNoDgtfx7GbfdskG6GTz6lFml_gQ4LdKeVZ7SiJb9uY5Cpuirrfu1MlhHbwgDyQjsyi2THtR2rMEEMhxjcO3LBYrWgh4Ha0HQ1AWUC03tksuizx43z1ceWMNpzRRQP5t6PyqlZdKyCEGlakqJPDb-GBKFQfe3ZbWE0_cJNrCRlhenIb_7WpymQppsOlgQur15DBICLoacE2daTspL4Nzd8jdYUJ6Q48qAAmhJaW0RZu3F6H-cgsVTbTXJQSltcVBa1jPfZ9sPXhNsrjrWvwJgihYrT7_13zzY5ANw15Kf0aJd1K6CqS0kk6zzXo0/92/848x480_1686360/index.m3u8
+
+
+#EXTINF:-1,NatureTime
+https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/ts-eu-w1-n2/playlist/amg00090-blueantllc-lovenature-au-samsungau/cb563d19736c6d8d84c23678d9f162ffa65928d80b6c852a6ab454876da64607d1e3b680fd358b785d9f01de6a1a0a080361cf12ce3407c3c76ad91174204213cfcac9229d86170ab5c60c2c3aab016635837209c0790a79dca93d0d8636ba304530e01b615b37c2ec5ca56852db80148b6f4adafb8c2360625f5c98435ee3b24aa4f6b05c11df68a6ac4a4e912658e68314c8c914b3d58546cf16d77ff945999af2da8714e0c9ab4591e523f66822405eb1c212a0de54a2c09f7b359d7f2c346f3f8486a68e82b81b25393addead9b075fa69bae1e945a256c96dab4e8d3e9e26991cabf147a3a8f9b02aa7c666a5290311849fc4bcfa2037f70091c6b88d2129cbb57c1d3680e0b5fc7b19b7ddb241ba193cfa9459a5fe04382dd29e559ed28896fdb98e42a6e8abadfbb53258476f0803c908ecca2d931ed476acc104321c6370edcb058ad6821e076b41d0d405940b4ded92cba2cf1e37cf571e58c369cd14503f9b7a3f2aa565d2b20841a56a4a893c36fe18128541f7b765b584d3f70936b0919617a721bffb5a9ca6429a6c3a5810babd790c12022e869c13675a4eca4be0dcddf23758509e90e3ca80026849696d1166edc5e87f9c82c5536d35c941296d71505ad633df67db0f5e136cae3ad6bf02608a162b4eb7f167bd3bd11b5d09e74af2d8cf49cf6ab72720b5e2b1695ef1/168/1280x720_3329040/index.m3u8
+
+#EXTINF:-1,Love Nature
+https://mumbai-edge.smartplaytv.in/LoveNature/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1,Stingray Naturescape
+https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/02f5be98-e3eb-4b07-861c-98c7689d09cd/1.m3u8
+
+#EXTINF:-1,Love Nature en Espanol
+https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8
+
+#EXTINF:-1,Better Life Nature Channel
+https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
+
+
+#EXTINF:-1,SEA TV [India]
+https://seatv.netlinkbroadcaster.com/hls/test.m3u8
+
+
+#EXTINF:-1,Chef Champion
+https://rpn.bozztv.com/gusa/gusa-chefchampion/index.m3u8
+
+#EXTINF:-1,TV5MONDE Chefs
+https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8
+
+#EXTINF:-1,Chef Roc Show
+https://rpn.bozztv.com/gusa/gusa-chefrock/index.m3u8
+
+#EXTINF:-1,
+
+#EXTINF:-1,
+
+#EXTINF:-1,
+
+#EXTINF:-1,
+
+#EXTINF:-1,
+
+#EXTINF:-1,
+
+
+
+
+
+
+
+
+
+
 
