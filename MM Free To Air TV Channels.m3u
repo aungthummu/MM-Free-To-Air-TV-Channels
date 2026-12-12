@@ -124,15 +124,8 @@ https://pull.fmp.live/sla/1-6afc73104ffb6ff5c854db72.m3u8?auth_key=1797098522-0-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Uni%20TV.png",Uni TV
 https://live.unitvmm.com/live/unitv01/playlist.m3u8
 
-#EXTINF:-1,Discovery World 1
-http://168.196.127.137:6001/play/a097/index.m3u8
-
 #EXTINF:-1,Discovery World 2
 http://38.250.174.39:8199/play/a01i/index.m3u8
-
-#EXTINF:-1,Discovery World 3
-http://209.61.12.77:9000/play/a08v/index.m3u8
-
 
 #EXTINF:-1,Discovery Channel
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
