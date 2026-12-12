@@ -130,7 +130,8 @@ https://pull.fmp.live/sla/1-6afc73104ffb6ff5c854db72.m3u8?auth_key=1797098522-0-
 #EXTINF:-1,Uni TV
 https://live.unitvmm.com/live/unitv01/playlist.m3u8
 
-#EXTINF:-1,Created By Aung Thu
-
-
+#EXTINF:-1,Discovery World
+http://168.196.127.137:6001/play/a097/index.m3u8
+http://38.250.174.39:8199/play/a01i/index.m3u8
+http://209.61.12.77:9000/play/a08v/index.m3u8
 
