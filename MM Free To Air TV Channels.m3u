@@ -218,29 +218,6 @@ http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8
 #EXTINF:-1,Animal Planet 3
 http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 
-#EXTINF:-1,Animal Planet live 1
-https://proxy.worldstvmobile.com/stream-proxy?url=http%3A%2F%2F88.212.7.14%2Flive%2Fanimal_hun%2Findex.m3u8&sid=anoww3un69mxkqlhng
-
-#EXTINF:-1,Animal Planet live 2
-https://proxy.worldstvmobile.com/stream-proxy?url=http%3A%2F%2F23.237.104.106%3A8080%2FUSA_ANIMAL_PLANET%2Findex.m3u8&sid=a1y2l9dijomxkqkc4j
-
-#EXTINF:-1,Animal Planet live 3
-https://proxy.worldstvmobile.com/stream-proxy?url=http%3A%2F%2F23.237.104.106%3A8080%2FUSA_ANIMAL_PLANET%2Findex.m3u8&sid=xkzrub9q4cmxkqpo8u
-
-#EXTINF:-1,Animal Planet live 4
-https://proxy.worldstvmobile.com/stream-proxy?url=http%3A%2F%2F88.212.7.14%2Flive%2Fanimal_hun%2Findex.m3u8&sid=qtrejbnaj7mxkqrpfi
-
-#EXTINF:-1,Animal Planet live 5
-https://proxy.worldstvmobile.com/stream-proxy?url=http%3A%2F%2F23.237.104.106%3A8080%2FUSA_ANIMAL_PLANET%2Ftracks-v1a1%2Fmono.m3u8&sid=dycmyamdu1mxkqt8ve
-
-#EXTINF:-1,Animal Planet live 6
-https://proxy.worldstvmobile.com/stream-proxy?url=http%3A%2F%2F88.212.7.14%2Flive%2Fanimal_hun%2Findex.m3u8&sid=f1ynary62cmxkqverj
-
-
-#EXTINF:-1,Animal Planet live 7
-https://proxy.worldstvmobile.com/stream-proxy?url=http%3A%2F%2F23.237.104.106%3A8080%2FUSA_ANIMAL_PLANET%2Findex.m3u8&sid=ac1rbvvhmomxkqvfnc
-
-
 
 #EXTINF:-1,
 
