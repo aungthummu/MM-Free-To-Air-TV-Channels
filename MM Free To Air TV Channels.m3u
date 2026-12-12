@@ -112,12 +112,12 @@ https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3
 #EXTINF:-1 tvg-id="FIFAPlusWomen.uk@English",FMP Football
 https://pull.fmp.live/sla/1-6afc73104ffb6ff5c854db72.m3u8?auth_key=1797098522-0-0-b360137135a1050f4f45d6942c13808b
 
-#EXTINF:-1 tvg-id="FIFAPlusWomen.uk@English",5 PLus
-https://streammain.myanmartvchannels.com:8443/website-5plus-stream/website-5plus-stream/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiAxMjowODo1OCBQTSZoYXNoX3ZhbHVlPVNNcklUTGxHSXpFdERjd1pKWllrQUE9PSZ2YWxpZG1pbnV0ZXM9MTAmaWQ9MTc5NzA3NzMzODk0MDc4MDY=
+#EXTINF:-1 tvg-id="FIFAPlusWomen.uk@English",k
+ttps://streammain.myanmartvchannels.com:8443/website-channel9-stream/website-channel9-stream/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiAxMjoxMjo1NSBQTSZoYXNoX3ZhbHVlPVZCK1RnMGRZK0VZRVBWdDJic3VXT3c9PSZ2YWxpZG1pbnV0ZXM9MTAmaWQ9MTc5NzA3NzU3NTMwMzEzNTk=
 
 
-
-
+#EXTINF:-1 tvg-id="FIFAPlusWomen.uk@English",k2
+https://streammain.myanmartvchannels.com:8443/website-channel9-stream/website-channel9-stream/chunks.m3u8?nimblesessionid=485&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiAxMjoxMjo1NSBQTSZoYXNoX3ZhbHVlPVZCK1RnMGRZK0VZRVBWdDJic3VXT3c9PSZ2YWxpZG1pbnV0ZXM9MTAmaWQ9MTc5NzA3NzU3NTMwMzEzNTk=
 
 
 
