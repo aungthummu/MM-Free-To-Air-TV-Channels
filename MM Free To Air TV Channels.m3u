@@ -18,6 +18,13 @@ http://103.215.194.93:8282/hls/fortunetv/vmix.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/5%20Plus.png",5 Plus
 https://mmtvs.exliatycl.online/5plus/stream.m3u8
 
+#EXTINF:-1,Channel 9
+ttps://mmtvs.exliatycl.online/channel9/stream.m3u8
+
+#EXTINF:-1,Channel K
+https://mmtvs.exliatycl.online/channelk/stream.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MWD.png",MWD 
 http://203.81.84.130/hls/mwd/index.m3u8
 
