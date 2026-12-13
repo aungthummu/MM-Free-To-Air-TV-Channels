@@ -15,17 +15,8 @@ https://ygncdn.com/live/mahar/360p/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Fortune%20TV.png",Fortune TV 
 http://103.215.194.93:8282/hls/fortunetv/vmix.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/5%20Plus.png",5 Plus
-https://mmtvs.exliatycl.online/5plus/stream.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Channel%209.png",Channel 9
-https://mmtvs.exliatycl.online/channel9/stream.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Channel%20K.png",Channel K
-https://mmtvs.exliatycl.online/channelk/stream.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/M%20Channel.png",M Channel
-https://mmtvs.exliatycl.online/mchannel/stream.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Uni%20TV.png",Uni TV
+https://live.unitvmm.com/live/unitv01/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MRTV%20Sport.png",MRTV Sport
 https://mrtvott.com/7d1a20ad00f37d51caa652cb259d10c3---/cache/MRTV-SPORT/m3u8/cache_MRTV-SPORT_m3u8_hls_m3u8_MRTV-SPORT-TS-H.m3u8
@@ -71,6 +62,18 @@ https://mrtvott.com/79f6841a1b7e764b5ead2c05209ac2ee---/cache/MRTV-Ent-HD/m3u8/c
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/DVB.png",DVB
 https://live-stream.dvb.no/hls/stream_high/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/5%20Plus.png",5 Plus
+https://mmtvs.exliatycl.online/5plus/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Channel%209.png",Channel 9
+https://mmtvs.exliatycl.online/channel9/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Channel%20K.png",Channel K
+https://mmtvs.exliatycl.online/channelk/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/M%20Channel.png",M Channel
+https://mmtvs.exliatycl.online/mchannel/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Mahar%20Esports.png",Mahar Esports
 https://ygncdn.com/live/maharesports/360p/chunks.m3u8
@@ -121,8 +124,7 @@ https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/FMP_Football.png" tvg-id="FIFAPlusWomen.uk@English",FMP Football
 https://pull.fmp.live/sla/1-6afc73104ffb6ff5c854db72.m3u8?auth_key=1797098522-0-0-b360137135a1050f4f45d6942c13808b
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Uni%20TV.png",Uni TV
-https://live.unitvmm.com/live/unitv01/playlist.m3u8
+
 
 #EXTINF:-1,Discovery World 2
 http://38.250.174.39:8199/play/a01i/index.m3u8
