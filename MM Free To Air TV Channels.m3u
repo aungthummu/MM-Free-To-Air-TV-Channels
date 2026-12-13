@@ -173,22 +173,22 @@ https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/BBC%20Drama.png",BBC Drama
 https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/480p/index.m3u8
 
-#EXTINF:-1,BBC News Pashto
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/BBC%20NEWS%20Pashto.png",BBC News Pashto
 https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_afghan_tv/t=3840/v=pv14/b=5070016/main.m3u8
 
-#EXTINF:-1,Animal Planet Latin America
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Animal%20Planet.png",Animal Planet Latin America
 https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
 
 
 
 
-#EXTINF:-1,Animal Planet 1
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Animal%20Planet.png",Animal Planet 1
 http://88.212.7.14/live/animal_hun/index.m3u8
 
-#EXTINF:-1,Animal Planet 2
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Animal%20Planet.png",Animal Planet 2
 http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8
 
-#EXTINF:-1,Animal Planet 3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Animal%20Planet.png",Animal Planet 3
 http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 
 
