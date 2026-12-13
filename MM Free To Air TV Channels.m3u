@@ -21,21 +21,6 @@ https://live.unitvmm.com/live/unitv01/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MRTV%20Sport.png",MRTV Sport
 https://mrtvott.com/7d1a20ad00f37d51caa652cb259d10c3---/cache/MRTV-SPORT/m3u8/cache_MRTV-SPORT_m3u8_hls_m3u8_MRTV-SPORT-TS-H.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MWD.png",MWD 
-http://203.81.84.130/hls/mwd/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MWD%20Variety.png",MWD Variety 
-http://203.81.84.130/hls/mwd_variety/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MWD%20Education.png",MWD EKS 
-http://203.81.84.130/hls/mwd_movie/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/%E1%80%80%E1%80%9C%E1%80%B1%E1%80%B8TV.png",ကလေး TV
-http://203.81.84.130/hls/mwd_serie/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Golden%20Land.png",Golden Land
-http://203.81.84.130/hls/mwd_document/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MRTV.png",MRTV
 https://mrtvott.com/cache/MRTV-HD/master.m3u8
 
@@ -59,6 +44,22 @@ http://203.81.84.130/hls/mwd_family/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/me.png",Channel me
 https://mrtvott.com/79f6841a1b7e764b5ead2c05209ac2ee---/cache/MRTV-Ent-HD/m3u8/cache_MRTV-Ent-HD_m3u8_hls_m3u8_MRTV-Ent-HD-TS-L.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MWD.png",MWD 
+http://203.81.84.130/hls/mwd/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MWD%20Variety.png",MWD Variety 
+http://203.81.84.130/hls/mwd_variety/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MWD%20Education.png",MWD EKS 
+http://203.81.84.130/hls/mwd_movie/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/%E1%80%80%E1%80%9C%E1%80%B1%E1%80%B8TV.png",ကလေး TV
+http://203.81.84.130/hls/mwd_serie/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Golden%20Land.png",Golden Land
+http://203.81.84.130/hls/mwd_document/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/DVB.png",DVB
 https://live-stream.dvb.no/hls/stream_high/index.m3u8
