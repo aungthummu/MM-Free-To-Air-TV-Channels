@@ -228,22 +228,12 @@ https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5g
 #EXTINF:-1 tvg-id="NationalGeographic.cz@SD",National Geographic1
 http://88.212.15.50/live/test_ngc/playlist.m3u8
 
-
 #EXTINF:-1 tvg-id="NationalGeographic.bg@SD",National Geographic2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a0ct
 
 #EXTINF:-1 tvg-id="NationalGeographicWild.bg@SD",National Geographic Wild3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a0cu
 
-
-#EXTINF:-1 tvg-id="NationalGeographic.pl@SD",National Geographic4 (576i)
-http://92.114.85.87:8006/play/a00a/index.m3u8
-
-
-#EXTINF:-1 tvg-id="NationalGeographic.ro@HD",National Geographic HD5 (1080i)
-http://92.83.151.161:8808/play/a042/index.m3u8
 
 #EXTINF:-1,
 
