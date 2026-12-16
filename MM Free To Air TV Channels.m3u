@@ -75,6 +75,18 @@ https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/ts-eu-w1-n2/p
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Mr.%20Bean%20Animated.png",Mr. Bean Animated
 https://amg00627-amg00627c28-rakuten-uk-3984.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanukcc-rakutenuk/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/ZooMoo.png",ZooMoo
+https://zoomoo-samsungau.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Tom%20%26%20Jerry.png",Tom & Jerry
+https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
+
+#EXTINF:-1,History
+https://freem3u.xyz/api/live/play.m3u8?vid=9856
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/SEATV.png",SEA TV [India]
+https://seatv.netlinkbroadcaster.com/hls/test.m3u8
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Discovery.png" tvg-id="DiscoveryChannelMiddleEastAfrica.us@SD",Discovery Middle East & Africa
 http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
 
@@ -135,9 +147,6 @@ https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Better%20Life%20Nature.png",Better Life Nature
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/SEATV.png",SEA TV [India]
-https://seatv.netlinkbroadcaster.com/hls/test.m3u8
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Chef%20Champion.png",Chef Champion
 https://rpn.bozztv.com/gusa/gusa-chefchampion/index.m3u8
 
@@ -181,11 +190,7 @@ http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8
 http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/ZooMoo.png",ZooMoo
-https://zoomoo-samsungau.amagi.tv/playlist.m3u8
 
-#EXTINF:-1,History
-https://freem3u.xyz/api/live/play.m3u8?vid=9856
 
 #EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional",National Geographic
 http://181.78.12.119:16123/play/ch30
@@ -194,8 +199,7 @@ http://190.93.224.42/NAT-GEO/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional",National Geographic
 http://181.78.79.131:8000/play/a0pt
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Tom%20%26%20Jerry.png",Tom & Jerry
-https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
+
 
 #EXTINF:-1 tvg-id="NationalGeographicWild.bg@SD",National Geographic Wild
 http://213.91.179.28:8000/play/a0cu
