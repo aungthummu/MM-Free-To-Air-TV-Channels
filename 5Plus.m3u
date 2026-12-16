@@ -1,0 +1,19 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/5%20Plus.png",5 Plus
+https://mmtvs.exliatycl.online/5plus/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Channel%209.png",Channel 9
+https://mmtvs.exliatycl.online/channel9/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Channel%20K.png",Channel K
+https://mmtvs.exliatycl.online/channelk/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/M%20Channel.png",M Channel
+https://mmtvs.exliatycl.online/mchannel/stream.m3u8
+
+
+
+
+
+
