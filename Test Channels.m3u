@@ -28,6 +28,47 @@ https://live-stream.dvb.no/hls/stream_high/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/DVB.png",DVB
 https://live-stream.dvb.no/hls/stream_src/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Mahar.png",Mahar
+https://ygncdn.com/live/mahar/360p/chunks.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MRTV.png",MRTV
+https://mrtvott.com/7d1a20ad00f37d51caa652cb259d10c3---/cache/MRTV-HD/master.m3u8
+https://mrtvott.com/ba0fa2a3fc843d8955e6428f695891d1---/cache/MRTV-HD/m3u8/cache_MRTV-HD-TS_m3u8_hls_m3u8_MRTV-HD-TS-L.m3u8
+https://mrtvott.com/ba0fa2a3fc843d8955e6428f695891d1---/cache/MRTV-HD/master.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MRTV%20NEWS.png",MRTV NEWS
+https://mrtvott.com/bf880911fed1f9b970d0e1a094b7e7fd---/cache/MRTV-NEWS-HD/m3u8/cache_MRTV-NEWS-HD_m3u8_hls_m3u8_MRTV-NEWS-HD-TS-M.m3u8
+https://mrtvott.com/7d1a20ad00f37d51caa652cb259d10c3---/cache/MRTV-NEWS-HD/master.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Farmer%20Channel.png",Farmer Channel 
+https://mrtvott.com/79f6841a1b7e764b5ead2c05209ac2ee---/cache/MRTV-FARMER/m3u8/cache_MRTV-FARMER_m3u8_hls_m3u8_MRTV-FARMER-TS-M.m3u8
+https://mrtvott.com/7d1a20ad00f37d51caa652cb259d10c3---/cache/MRTV-FARMER/master.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MITV.png",MITV
+https://mrtvott.com/bf880911fed1f9b970d0e1a094b7e7fd---/cache/MITV/master.m3u8
+https://mrtvott.com/7d1a20ad00f37d51caa652cb259d10c3---/cache/MITV/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MRTV%20Parliment.png",Hluttaw
+https://mrtvott.com/bf880911fed1f9b970d0e1a094b7e7fd---/cache/MRTV-HLUTTAW/m3u8/cache_MRTV-HLUTTAW_m3u8_hls_m3u8_MRTV-HLUTTAW-TS-H.m3u8
+https://mrtvott.com/7d1a20ad00f37d51caa652cb259d10c3---/cache/MRTV-HLUTTAW/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/me.png",Channel me
+https://mrtvott.com/7d1a20ad00f37d51caa652cb259d10c3---/cache/MRTV-Ent-HD/master.m3u8
+https://mrtvott.com/79f6841a1b7e764b5ead2c05209ac2ee---/cache/MRTV-Ent-HD/m3u8/cache_MRTV-Ent-HD_m3u8_hls_m3u8_MRTV-Ent-HD-TS-L.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/NRC.png",NRC
+https://mrtvott.com/7d1a20ad00f37d51caa652cb259d10c3---/cache/MRTV-NRC-HD/master.m3u8
+https://mrtvott.com/7d1a20ad00f37d51caa652cb259d10c3---/cache/MRTV-NRC-HD/m3u8/cache_MRTV-NRC-HD_m3u8_hls_m3u8_MRTV-NRC-HD-TS-L.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MRTV%20Sport.png",MRTV Sport
+https://mrtvott.com/7d1a20ad00f37d51caa652cb259d10c3---/cache/MRTV-SPORT/master.m3u8
+https://mrtvott.com/7d1a20ad00f37d51caa652cb259d10c3---/cache/MRTV-SPORT/m3u8/cache_MRTV-SPORT_m3u8_hls_m3u8_MRTV-SPORT-TS-H.m3u8
+https://mrtvott.com/ba0fa2a3fc843d8955e6428f695891d1---/cache/MRTV-SPORT/master.m3u8
 
 
 
