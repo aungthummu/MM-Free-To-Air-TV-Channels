@@ -132,6 +132,9 @@ https://53ff3982.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/Umxh
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Real%20Wild.png",Real Wild
 https://amg00426-littledotstudio-realwildnz-samsungnz-wz0bm.amagi.tv/ts-ap-s1-n1/playlist/amg00426-littledotstudio-realwildnz-samsungnz/y1Y9GXNsbY2EwjZ42fFi_6ZZKNgLbIUqarRUh22mRgfR47aA_TWLeF2fAd5qGgoIA2HPEs40B8PHatkRdCBCE8_KySKdhhcKtcYMLDqrAWY1g3IJwHkKedypPQ2GNrowRTDgG2FbN8LsXKVoUtuAFItvStr7jCNgYl9cmENe47JK9aq3CxPYPfKsSk6RKFjmgxTIyRS-hNdGnxaCcfccm5T32tYT4MmrRZHlI_ZoIkBescISoN5UosCfezWdfyw0bz-EhqaOgrgbJTk63erZsHX6abrh6UWiVsltq06NPp4mmRyr8UejqPmwKqfGZqUpAxGEn8S8-iA39wCRxriNISnLtXwdNoDgtfx7GbfdskG6GTz6lFml_gQ4LdKeVZ7SiJb9uY5Cpuirrfu1MlhHbwgDyQjsyi2THtR2rMEEMhxjcO3LBYrWgh4Ha0HQ1AWUC03tksuizx43z1ceWMNpzRRQP5t6PyqlZdKyCEGlakqJPDb-GBKFQfe3ZbWE0_cJNrCRlhenIb_7WpymQppsOlgQur15DBICLoacE2daTspL4Nzd8jdYUJ6Q48qAAmhJaW0RZu3F6H-cgsVTbTXJQSltcVBa1jPfZ9sPXhNsrjrWvwJgihYrT7_13zzY5ANw15Kf0aJd1K6CqS0kk6zzXo0/92/848x480_1686360/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/InWild.png",InWild
+https://amg00861-terninternation-inwild-samsungau-3qrga.amagi.tv/playlist/amg00861-terninternation-inwild-samsungau/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Animal%20Planet.png",Animal Planet Latin America
 https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
 
@@ -144,11 +147,14 @@ https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/ts-eu-w1-n2/p
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Love%20Nature.png",Love Nature
 https://mumbai-edge.smartplaytv.in/LoveNature/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Stingray%20Naturescape.png",Stingray Naturescape
-https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/02f5be98-e3eb-4b07-861c-98c7689d09cd/1.m3u8
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Love%20Nature.png",Love Nature en Espanol
 https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Love%20Nature.png" tvg-id="LoveNature.ca@4KCzechia",Love Nature 4K Czechia
+http://88.212.15.50/live/test_love_nature_uhd_atktv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Stingray%20Naturescape.png",Stingray Naturescape
+https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/02f5be98-e3eb-4b07-861c-98c7689d09cd/1.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Better%20Life%20Nature.png",Better Life Nature
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
@@ -231,8 +237,7 @@ https://stream.nasatv.com.mk/hls/nasatv_live.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/DW%20Documentary.png",DW Documentary
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/stream04/streamPlaylist.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Love%20Nature.png" tvg-id="LoveNature.ca@4KCzechia",Love Nature 4K Czechia
-http://88.212.15.50/live/test_love_nature_uhd_atktv/playlist.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/RT%20Documentary.png",RT Documentary
 https://rt-rtd.rttv.com/dvr/rtdoc/playlist_800Kb.m3u8
@@ -243,33 +248,11 @@ https://db34cc6127ac459db55cab5f97cd66b9.mediatailor.us-west-2.amazonaws.com/v1/
 
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/InWild.png",InWild
-https://amg00861-terninternation-inwild-samsungau-3qrga.amagi.tv/playlist/amg00861-terninternation-inwild-samsungau/playlist.m3u8
+
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/The%20Pet%20Collective.png",The Pet Collective
 https://8bcca9f4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVGhlUGV0Q29sbGVjdGl2ZV9ITFM/playlist.m3u8
-
-
-
-#EXTINF:-1,Motorvision
-https://mvg-mv.otteravision.com/mvg/mv/mv_1080p.m3u8
-
-#EXTINF:-1 tvg-id="Motorvision.de@SD",Motorvision.TV
-https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01329-otterainc-motorvisionnz-samsungnz/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Motorvision.de@SD",Motorvision (1080i)
-https://mvg-mv.otteravision.com/mvg/mv/mv_1080p.m3u8
-
-#EXTINF:-1 tvg-id="Motorvision.de@SD",Motorvision (1080p)
-https://mvg-mv-xumo.otteravision.com/mvg/mv/mv.m3u8
-
-#EXTINF:-1 tvg-id="Motorvision.de@SD",Motorvision TV
-https://jmp2.uk/plu-60e5ea9a9bb4200008376f76.m3u8
-
-
-
-
 
 #EXTINF:-1,Motorvision+
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
@@ -301,8 +284,6 @@ https://amg01258-raycomsports-powernationau-samsungau-18bwc.amagi.tv/playlist.m3
 
 #EXTINF:-1 tvg-id="",MTRSPT 1 (1080p)
 https://amg02873-kravemedia-mtrspt1-samsungnz-k70ln.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-samsungnz/playlist.m3u8
-https://amg02873-kravemedia-mtrspt1-samsungau-2anp4.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-samsungau/playlist.m3u8
-
 
 #EXTINF:-1,RTL
 https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
