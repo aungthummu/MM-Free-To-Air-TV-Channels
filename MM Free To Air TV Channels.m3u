@@ -199,11 +199,6 @@ https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_afghan
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/China%20Travel.png",China Travel
 https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
 
-#EXTINF:-1 tvg-id="TravelPlusAdventure.ru@HD",Travel+Adventure HD (1080p)
-http://77.232.131.211/TravelAdventureHD/index.m3u8
-http://31.148.48.15/Travel_Adventure_HD/index.m3u8
-
-
 #EXTINF:-1,Travel TV
 https://streamer103.neterra.tv/travel/live.m3u8
 
