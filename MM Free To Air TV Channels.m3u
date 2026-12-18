@@ -277,36 +277,36 @@ https://linear-1683.frequency.stream/mt/vizio/1683/hls/master/playlist.m3u8
 #EXTINF:-1,PowerNation TV
 https://amg01258-raycomsports-powernationau-samsungau-18bwc.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="",MTRSPT 1 (1080p)
+#EXTINF:-1 tvg-id="",MTRSPT 1
 https://amg02873-kravemedia-mtrspt1-samsungnz-k70ln.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-samsungnz/playlist.m3u8
 
 #EXTINF:-1,RTL
 https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
 
-#EXTINF:-1 tvg-id="RacerSelect.us@SD",RACER Select (1080p)
+#EXTINF:-1 tvg-id="RacerSelect.us@SD",RACER Select
 https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8
 https://amg00378-maverickenterta-mavtv-vizious-y216k.amagi.tv/playlist/amg00378-maverickenterta-mavtv-vizious/playlist.m3u8
 
-#EXTINF:-1 tvg-id="PowerNationTV.us@SD",PowerNation (1080p)
+#EXTINF:-1 tvg-id="PowerNationTV.us@SD",PowerNation
 https://amg01258-raycomsports-powernationnz-samsungnz-q92ks.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="PowerNationTV.us@SD",POWERNATION
 https://jmp2.uk/plu-63b48016d9dd51000828fa37.m3u8
 
-#EXTINF:-1 tvg-id="PowerNationTV.us@SD",PowerNation (1080p)
+#EXTINF:-1 tvg-id="PowerNationTV.us@SD",PowerNation
 https://amg01258-raycomsports-powernationau-samsungau-18bwc.amagi.tv/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="ESPN.br@SD",ESPN (1080p)
+#EXTINF:-1 tvg-id="ESPN.br@SD",ESPN
 http://181.78.197.59:8000/play/a07z/index.m3u8
 
-#EXTINF:-1 tvg-id="ESPN5LatinAmerica.us@South",ESPN 5 Latin America (1080p)
+#EXTINF:-1 tvg-id="ESPN5LatinAmerica.us@South",ESPN 5 Latin America
 http://181.78.12.119:16123/play/ch19/index.m3u8
 
-#EXTINF:-1 tvg-id="ESPN8TheOcho.us@ESPN8TheOchoHD",ESPN8 The Ocho (1080p)
+#EXTINF:-1 tvg-id="ESPN8TheOcho.us@ESPN8TheOchoHD",ESPN8 The Ocho
 https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
 
-#EXTINF:-1 tvg-id="StarSportsKhel.in@SD",Star Sports (1080p)
+#EXTINF:-1 tvg-id="StarSportsKhel.in@SD",Star Sports
 http://103.175.73.12:8080/live/151/151_0.m3u8
 
 
