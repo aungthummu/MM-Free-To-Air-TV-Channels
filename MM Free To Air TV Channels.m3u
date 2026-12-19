@@ -279,7 +279,7 @@ https://linear-1683.frequency.stream/mt/vizio/1683/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MTRSPT1.png",MTRSPT 1
 https://amg02873-kravemedia-mtrspt1-samsungnz-k70ln.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-samsungnz/playlist.m3u8
 
-#EXTINF:-1,RTL
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/RTL.png",RTL
 https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
 
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/PowerNation.png" tvg-id="PowerNationTV.us@SD",PowerNation
