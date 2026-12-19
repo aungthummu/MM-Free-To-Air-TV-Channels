@@ -70,5 +70,16 @@ https://mrtvott.com/7d1a20ad00f37d51caa652cb259d10c3---/cache/MRTV-SPORT/master.
 https://mrtvott.com/7d1a20ad00f37d51caa652cb259d10c3---/cache/MRTV-SPORT/m3u8/cache_MRTV-SPORT_m3u8_hls_m3u8_MRTV-SPORT-TS-H.m3u8
 https://mrtvott.com/ba0fa2a3fc843d8955e6428f695891d1---/cache/MRTV-SPORT/master.m3u8
 
+#EXTINF:-1 tvg-id="RacerSelect.us@SD",RACER Select
+https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8
+https://amg00378-maverickenterta-mavtv-vizious-y216k.amagi.tv/playlist/amg00378-maverickenterta-mavtv-vizious/playlist.m3u8
+https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8
+
+
+#EXTINF:-1 tvg-id="PowerNationTV.us@SD",PowerNation
+https://amg01258-raycomsports-powernationau-samsungau-18bwc.amagi.tv/playlist.m3u8
+https://amg01258-raycomsports-powernationau-samsungau-18bwc.amagi.tv/playlist.m3u8
+
+
 
 
