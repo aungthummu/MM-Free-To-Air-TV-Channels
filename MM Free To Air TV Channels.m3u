@@ -88,7 +88,7 @@ https://freem3u.xyz/api/live/play.m3u8?vid=9856
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.15.50/live/test_h2/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://github.com/aungthummu/MM-Free-To-Air-TV-Channels/blob/main/Channel%20Logo/History2.png?raw=true" tvg-id="History2LatinAmerica.us@Panregional",History 2 Latin America (1080p)
+#EXTINF:-1 tvg-logo="https://github.com/aungthummu/MM-Free-To-Air-TV-Channels/blob/main/Channel%20Logo/History2.png?raw=true" tvg-id="History2LatinAmerica.us@Panregional",History 2 Latin America
 http://190.93.224.42/HISTORY-2/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/SEATV.png",SEA TV [India]
@@ -307,13 +307,13 @@ https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
 #EXTINF:-1 tvg-id="StarSportsKhel.in@SD",Star Sports
 http://103.175.73.12:8080/live/151/151_0.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/WeatherSpy.png",WeatherSpy US
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/WeatherSpy.png",Weather Spy US
 https://beaece44.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1dlYXRoZXJTcHlfSExT/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/WeatherSpy.png",WeatherSpy AU
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/WeatherSpy.png",Weather Spy AU
 https://jukin-weatherspy-2-au.samsung.wurl.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/WeatherSpy.png",WeatherSpy IN
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/WeatherSpy.png",Weather Spy IN
 https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://github.com/aungthummu/MM-Free-To-Air-TV-Channels/blob/main/Channel%20Logo/Advanture%20Earth.png?raw=true",Adventure Earth
