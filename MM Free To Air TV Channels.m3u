@@ -301,7 +301,7 @@ http://181.78.197.59:8000/play/a07z/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/ESPN.png" tvg-id="ESPN5LatinAmerica.us@South",ESPN 5 Latin America
 http://181.78.12.119:16123/play/ch19/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/ESPN.png" tvg-id="ESPN8TheOcho.us@ESPN8TheOchoHD",ESPN8 The Ocho
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/ESPN.png" tvg-id="ESPN8TheOcho.us@ESPN8TheOchoHD",ESPN 8 The Ocho
 https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
 
 #EXTINF:-1 tvg-id="StarSportsKhel.in@SD",Star Sports
