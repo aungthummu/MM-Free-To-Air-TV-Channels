@@ -337,6 +337,7 @@ https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0
 
 #EXTINF:-1 tvg-logo="https://github.com/aungthummu/MM-Free-To-Air-TV-Channels/blob/main/Channel%20Logo/Chukker.png?raw=true" tvg-id="",Chukker
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3bd726a3-0d30-491d-b5e7-e1afb6e02112/manifest.m3u8
+https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3bd726a3-0d30-491d-b5e7-e1afb6e02112/master.m3u8?hdnts=st=1797865758~exp=1797887358~acl=!*/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3bd726a3-0d30-491d-b5e7-e1afb6e02112/*!/payload/yupptvott_5_-1_42fe2501-f0fd-4cee-1fbd-26479ee949c9_SG_178.83.89.90_yupptv_1_channel_6605_-1/*~data=yupptvott_5_-1_42fe2501-f0fd-4cee-1fbd-26479ee949c9_SG_178.83.89.90_yupptv_1_channel_6605_-1~hmac=88e5c2e930ef594594ff5d65cc53b87b81d44623a0784d76c95b79d44c624b80&ads.content_custom_3_param=yuppfastint&ads.ip=178.83.89.90&did=42fe2501-f0fd-4cee-1fbd-26479ee949c9&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=SPORTS&ads.content_custom_1_param=&ads.channel=6605&ads.channel_name=THECHUKKERCHANNEL&ads.language=ENG&content_custom_2_param=fusion-web&ads.user=0&ads.ua=Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/159.0.0.0Safari/537.36
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Chrono.png" tvg-id="",Chrono
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d375ebca-9cd0-475e-ad4d-0cde6634de9c/manifest.m3u8
@@ -346,6 +347,12 @@ https://streams2.sofast.tv/sofastplayout/WiseM3U8_2/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Nautical%20Channel.png",Nautical Channel
 https://squirrel.cdn.plenitas.pro/nautical-es/hls/index.m3u8
+https://streams2.sofast.tv/vglive-sk-231198/index_3.m3u8
+
+#EXTINF:-1 tvg-id="NauticalChannel.it@SD" tvg-logo="https://i.imgur.com/2ByDyzL.png" group-title="Sports",Nautical Channel (720p)
+https://a-cdn.klowdtv.com/live2/nautical_720p/playlist.m3u8
+https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/f2e7e4ed-1b9c-4404-9fc6-41d0d13880b7/index.m3u8?hdnts=st=1797865594~exp=1797887194~acl=!*/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/f2e7e4ed-1b9c-4404-9fc6-41d0d13880b7/*!/payload/yupptvott_5_-1_42fe2501-f0fd-4cee-1fbd-26479ee949c9_SG_178.83.89.90_yupptv_1_channel_7000_-1/*~data=yupptvott_5_-1_42fe2501-f0fd-4cee-1fbd-26479ee949c9_SG_178.83.89.90_yupptv_1_channel_7000_-1~hmac=719c3944d9bc1c1691711bbe92df91f78cbb4bbb97ec12c51ff456c31f34d3d9&ads.content_custom_3_param=yuppfastint&ads.ip=178.83.89.90&did=42fe2501-f0fd-4cee-1fbd-26479ee949c9&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=SPORTS&ads.content_custom_1_param=&ads.channel=7000&ads.channel_name=NauticalChannel&ads.language=ENG&content_custom_2_param=fusion-web&ads.user=0&ads.ua=Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/159.0.0.0Safari/537.36
+
 
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/AbsintheTV.png" tvg-id="",Absinthe TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/254b2fef-a3dd-4a6d-af18-38711e02e31c/manifest.m3u8
@@ -380,6 +387,45 @@ https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/db
 https://proxy.worldstvmobile.com/stream-proxy?url=https%3A%2F%2Fjmp2.uk%2Fplu-6077045b6031bd00078de127.m3u8&sid=rmyeu391etmxw30zh0
 
 #EXTINF:-1,
+
+
+#EXTINF:-1 tvg-id="ESPN2.us@SD" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Sports",ESPN 2 (1080p)
+http://23.237.104.27:8080/USA_ESPN2/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN2LatinAmerica.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="Sports",ESPN 2 Latin America Colombia (1080p)
+http://38.211.118.56:50002/play/a0fa/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN5LatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png" group-title="Sports",ESPN 5 Latin America (1080p)
+http://181.78.12.119:16123/play/ch19/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN6LatinAmerica.us@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png" group-title="Sports",ESPN 6 Latin America (1080p)
+http://38.250.174.39:8199/play/a01a/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN8.The.Ocho.us2" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png" group-title="Sports",ESPN8: The Ocho (1080p)
+https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
+
+#EXTINF:-1 tvg-id="ESPNDeportes.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/ESPN_Deportes.svg/960px-ESPN_Deportes.svg.png" group-title="Sports",ESPN Deportes (1080p)
+http://168.228.194.242:48002/play/a0of/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPNLatinAmerica.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports",ESPN Latin America Colombia (1080p)
+http://181.78.211.244:8005/play/a08q/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPNPremium.ar@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-title="Sports",ESPN Premium HD
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
