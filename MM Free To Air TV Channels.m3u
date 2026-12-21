@@ -100,10 +100,7 @@ https://seatv.netlinkbroadcaster.com/hls/test.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Discovery.png" tvg-id="DiscoveryChannelMiddleEastAfrica.us@SD",Discovery Middle East & Africa
 http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Discovery.png" tvg-id="DiscoveryChannel.us@East",Discovery 1
-http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Discovery.png",Discovery 2
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Discovery.png",Discovery
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
 
 #EXTINF:-1,Discovery World
@@ -147,6 +144,7 @@ https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476/variant/221000
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/TerraMater%20Wild.png",Terra Mater WILD
 https://53ff3982.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9UZXJyYU1hdGVyV2lsZF9ITFM/e68071bf-6c71-4cff-bb71-3ddfa2af0365/3.m3u8
+https://53ff3982.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9UZXJyYU1hdGVyV2lsZF9ITFM/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Real%20Wild.png",Real Wild
 https://amg00426-littledotstudio-realwildnz-samsungnz-wz0bm.amagi.tv/ts-ap-s1-n1/playlist/amg00426-littledotstudio-realwildnz-samsungnz/y1Y9GXNsbY2EwjZ42fFi_6ZZKNgLbIUqarRUh22mRgfR47aA_TWLeF2fAd5qGgoIA2HPEs40B8PHatkRdCBCE8_KySKdhhcKtcYMLDqrAWY1g3IJwHkKedypPQ2GNrowRTDgG2FbN8LsXKVoUtuAFItvStr7jCNgYl9cmENe47JK9aq3CxPYPfKsSk6RKFjmgxTIyRS-hNdGnxaCcfccm5T32tYT4MmrRZHlI_ZoIkBescISoN5UosCfezWdfyw0bz-EhqaOgrgbJTk63erZsHX6abrh6UWiVsltq06NPp4mmRyr8UejqPmwKqfGZqUpAxGEn8S8-iA39wCRxriNISnLtXwdNoDgtfx7GbfdskG6GTz6lFml_gQ4LdKeVZ7SiJb9uY5Cpuirrfu1MlhHbwgDyQjsyi2THtR2rMEEMhxjcO3LBYrWgh4Ha0HQ1AWUC03tksuizx43z1ceWMNpzRRQP5t6PyqlZdKyCEGlakqJPDb-GBKFQfe3ZbWE0_cJNrCRlhenIb_7WpymQppsOlgQur15DBICLoacE2daTspL4Nzd8jdYUJ6Q48qAAmhJaW0RZu3F6H-cgsVTbTXJQSltcVBa1jPfZ9sPXhNsrjrWvwJgihYrT7_13zzY5ANw15Kf0aJd1K6CqS0kk6zzXo0/92/848x480_1686360/index.m3u8
@@ -312,10 +310,6 @@ http://168.228.194.242:48002/play/a0of/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPNPremium.ar@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" ,ESPN Premium HD
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
-
-
-
-
 
 
 #EXTINF:-1 tvg-id="StarSportsKhel.in@SD",Star Sports
