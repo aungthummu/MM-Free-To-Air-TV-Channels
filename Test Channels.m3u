@@ -1,95 +1,430 @@
 #EXTM3U
 
-Test Channels
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Mahar%20Bawdi.png",မဟာဗောဓိ
+https://live.pyoneplay.com/live/01m2tfrqkdceydf6g6f48pdrmn/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/5%20Plus.png",5 Plus
-https://mmtvs.exliatycl.online/5plus/stream.m3u8
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MRTV-4.png",MRTV-4
+https://live.pyoneplay.com/live/01m2sn12yc6v2enx392qj2ekqt/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Channel%209.png",Channel 9
-https://mmtvs.exliatycl.online/channel9/stream.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Channel%20K.png",Channel K
-https://mmtvs.exliatycl.online/channelk/stream.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/M%20Channel.png",M Channel
-https://mmtvs.exliatycl.online/mchannel/stream.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Animal%20Planet.png",Animal Planet 1
-http://88.212.7.14/live/animal_hun/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Animal%20Planet.png",Animal Planet 2
-http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8
-
-
-Backup Channels
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/DVB.png",DVB
-https://live-stream.dvb.no/hls/stream_high/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/DVB.png",DVB
-https://live-stream.dvb.no/hls/stream_src/index.m3u8
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Channel7.png",Channel 7
+https://live.pyoneplay.com/live/01m2sr3kyn6bztz3xk02w3t7pn/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Mahar.png",Mahar
-https://ygncdn.com/live/mahar/360p/chunks.m3u8
+https://ygncdn.com/live/mahar/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MRTV.png",MRTV
-https://mrtvott.com/7d1a20ad00f37d51caa652cb259d10c3---/cache/MRTV-HD/master.m3u8
-https://mrtvott.com/ba0fa2a3fc843d8955e6428f695891d1---/cache/MRTV-HD/m3u8/cache_MRTV-HD-TS_m3u8_hls_m3u8_MRTV-HD-TS-L.m3u8
-https://mrtvott.com/ba0fa2a3fc843d8955e6428f695891d1---/cache/MRTV-HD/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Fortune%20TV.png",Fortune TV 
+http://103.215.194.93:8282/hls/fortunetv/vmix.m3u8
 
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MRTV%20NEWS.png",MRTV NEWS
-https://mrtvott.com/bf880911fed1f9b970d0e1a094b7e7fd---/cache/MRTV-NEWS-HD/m3u8/cache_MRTV-NEWS-HD_m3u8_hls_m3u8_MRTV-NEWS-HD-TS-M.m3u8
-https://mrtvott.com/7d1a20ad00f37d51caa652cb259d10c3---/cache/MRTV-NEWS-HD/master.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Farmer%20Channel.png",Farmer Channel 
-https://mrtvott.com/79f6841a1b7e764b5ead2c05209ac2ee---/cache/MRTV-FARMER/m3u8/cache_MRTV-FARMER_m3u8_hls_m3u8_MRTV-FARMER-TS-M.m3u8
-https://mrtvott.com/7d1a20ad00f37d51caa652cb259d10c3---/cache/MRTV-FARMER/master.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MITV.png",MITV
-https://mrtvott.com/bf880911fed1f9b970d0e1a094b7e7fd---/cache/MITV/master.m3u8
-https://mrtvott.com/7d1a20ad00f37d51caa652cb259d10c3---/cache/MITV/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MRTV%20Parliment.png",Hluttaw
-https://mrtvott.com/bf880911fed1f9b970d0e1a094b7e7fd---/cache/MRTV-HLUTTAW/m3u8/cache_MRTV-HLUTTAW_m3u8_hls_m3u8_MRTV-HLUTTAW-TS-H.m3u8
-https://mrtvott.com/7d1a20ad00f37d51caa652cb259d10c3---/cache/MRTV-HLUTTAW/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/me.png",Channel me
-https://mrtvott.com/7d1a20ad00f37d51caa652cb259d10c3---/cache/MRTV-Ent-HD/master.m3u8
-https://mrtvott.com/79f6841a1b7e764b5ead2c05209ac2ee---/cache/MRTV-Ent-HD/m3u8/cache_MRTV-Ent-HD_m3u8_hls_m3u8_MRTV-Ent-HD-TS-L.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/NRC.png",NRC
-https://mrtvott.com/7d1a20ad00f37d51caa652cb259d10c3---/cache/MRTV-NRC-HD/master.m3u8
-https://mrtvott.com/7d1a20ad00f37d51caa652cb259d10c3---/cache/MRTV-NRC-HD/m3u8/cache_MRTV-NRC-HD_m3u8_hls_m3u8_MRTV-NRC-HD-TS-L.m3u8
-
-
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Uni%20TV.png",Uni TV
+https://live.unitvmm.com/live/unitv01/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MRTV%20Sport.png",MRTV Sport
-https://mrtvott.com/7d1a20ad00f37d51caa652cb259d10c3---/cache/MRTV-SPORT/master.m3u8
-https://mrtvott.com/7d1a20ad00f37d51caa652cb259d10c3---/cache/MRTV-SPORT/m3u8/cache_MRTV-SPORT_m3u8_hls_m3u8_MRTV-SPORT-TS-H.m3u8
-https://mrtvott.com/ba0fa2a3fc843d8955e6428f695891d1---/cache/MRTV-SPORT/master.m3u8
+https://mrtvott.com/cache/MRTV-SPORT/master.m3u8
 
-#EXTINF:-1 tvg-id="RacerSelect.us@SD",RACER Select
-https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8
-https://amg00378-maverickenterta-mavtv-vizious-y216k.amagi.tv/playlist/amg00378-maverickenterta-mavtv-vizious/playlist.m3u8
-https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MRTV.png",MRTV
+https://mrtvott.com/cache/MRTV-HD/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MRTV%20NEWS.png",MRTV NEWS
+https://mrtvott.com/cache/MRTV-NEWS-HD/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MITV.png",MITV
+https://mrtvott.com/cache/MITV/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Farmer%20Channel.png",Farmer Channel 
+https://mrtvott.com/cache/MRTV-FARMER/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/NRC.png",NRC
+https://mrtvott.com/cache/MRTV-NRC-HD/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MRTV%20Parliment.png",Hluttaw
+https://mrtvott.com/cache/MRTV-HLUTTAW/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/channel%20B.png",Channel B
+http://203.81.84.130/hls/mwd_family/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/me.png",Channel me
+https://mrtvott.com/cache/MRTV-Ent-HD/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MWD.png",MWD 
+http://203.81.84.130/hls/mwd/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MWD%20Variety.png",MWD Variety 
+http://203.81.84.130/hls/mwd_variety/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MWD%20Education.png",MWD EKS 
+http://203.81.84.130/hls/mwd_movie/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/%E1%80%80%E1%80%9C%E1%80%B1%E1%80%B8TV.png",ကလေး TV
+http://203.81.84.130/hls/mwd_serie/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Golden%20Land.png",Golden Land
+http://203.81.84.130/hls/mwd_document/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/DVB.png",DVB
+https://live-stream.dvb.no/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Mahar%20Esports.png",Mahar Esports
+https://ygncdn.com/live/maharesports/360p/chunks.m3u8
 
 
-#EXTINF:-1 tvg-id="PowerNationTV.us@SD",PowerNation
-https://amg01258-raycomsports-powernationau-samsungau-18bwc.amagi.tv/playlist.m3u8
-https://amg01258-raycomsports-powernationau-samsungau-18bwc.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="History2LatinAmerica.us@Panregional",History 2 Latin America (1080p)
-http://181.225.190.242:8000/play/a023
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Mr.%20Bean.png" tvg-id="MrBeanLiveAction.uk@English",Mr. Bean
+https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/cb563d19736c6d8d84c23678d9f162ffa65928d80b6c852a6ab454876da64607d1e3b680fd358b785d9f01de6a1a0a080361cf12ce3407c3c76ad91174204213cfcac9229d86170ab5c60c2c3aab016635837209c0790a79dca93d0d8636ba304530e01b615b37c2ec5ca56852db80148b6f4adafb8c2360625f5c98435ee3b24aa3a9e55f108969a3ac4a4e962958e68314c8c94deed3dd469b16d424f116ccc3f4ddd141e0c9ab4591e523f66822405eb1c212a0de54a2c09f7b359d7f2c346f3f8486a68e82b81b25393addead9b075fa69bae1e945a256c96dab4e8d3e9e26991cabf147a3a8f9b02aa7c666a5290311849fc4bcfa2037f70091c6b88d2129cbb57c1d3680e0b5fc7b19b7ddb241ba193cfa9459a5fe04382dd29e559ed28896fdb98e42a6e8abadfbb53258476f0803c908ecca2d931ed476acc104321c6370edcb058ad6821e076b41d0d405940b4ded92cba2cf1e37cf571e58c369cd14503f9b7a3f2aa565d2b20841a56a4a893c36fe18128541f7b765b584d3f70936b0919617a721bffb5a9ca6429a6c3a5810babd790c12022e869c13675a4eca4be0dcddf23758509e90e3ca80026849696d1166edc5e87f9c82c5536d35c941296d71505ad633df67db0f5e136cae3ad6bf02608a162b4eb7f76cbd3bc65a5d09e7922b85339bf380f5fcffb7d27f79a7d9/103/848x480_1686360/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Mr.%20Bean%20Animated.png",Mr. Bean Animated
+https://amg00627-amg00627c28-rakuten-uk-3984.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanukcc-rakutenuk/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/ZooMoo.png",ZooMoo
+https://zoomoo-samsungau.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Tom%20%26%20Jerry.png",Tom & Jerry
+https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
+
+#EXTINF:-1,History
+https://freem3u.xyz/api/live/play.m3u8?vid=9856
+
+#EXTINF:-1 tvg-logo="https://github.com/aungthummu/MM-Free-To-Air-TV-Channels/blob/main/Channel%20Logo/History2.png?raw=true" tvg-id="History2.cz@SD",History2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://88.212.15.50/live/test_h2/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://github.com/aungthummu/MM-Free-To-Air-TV-Channels/blob/main/Channel%20Logo/History2.png?raw=true" tvg-id="History2LatinAmerica.us@Panregional",History 2 Latin America
+http://190.93.224.42/HISTORY-2/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/SEATV.png",SEA TV [India]
+https://seatv.netlinkbroadcaster.com/hls/test.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Discovery.png" tvg-id="DiscoveryChannelMiddleEastAfrica.us@SD",Discovery Middle East & Africa
+http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Discovery.png",Discovery
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
+
+#EXTINF:-1,Discovery World
+http://38.250.174.39:8199/play/a01i/index.m3u8
+
+#EXTINF:-1,Discovery Turbo
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/FIFA%2B.png" tvg-id="FIFAPlus.uk@UnitedStates",FIFA+ United States
+https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/FIFA%2B%20Women.png" tvg-id="FIFAPlusWomen.uk@English",FIFA+ Women
+https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/FMP.png" tvg-id="FIFAPlusWomen.uk@English",FMP Football
+https://pull.fmp.live/sla/1-6afc73104ffb6ff5c854db72.m3u8?auth_key=1797098522-0-0-b360137135a1050f4f45d6942c13808b
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Chef%20Champion.png",Chef Champion
+https://rpn.bozztv.com/gusa/gusa-chefchampion/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/TV5Monde%2BChefs.png",TV5MONDE Chefs
+https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Chef%20Roc%20Show.png",Chef Roc Show
+https://rpn.bozztv.com/gusa/gusa-chefrock/index.m3u8
+
+#EXTINF:-1,Paris Premiere
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/WildEarth.png",Wild Earth
+https://dqga3jatxofgx.cloudfront.net/WildEarth720.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/WildTV.png",Wild TV
+https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476/variant/22100056.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/TerraMater%20Wild.png",Terra Mater WILD
+https://53ff3982.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9UZXJyYU1hdGVyV2lsZF9ITFM/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Real%20Wild.png",Real Wild
+https://amg00426-littledotstudio-realwildnz-samsungnz-wz0bm.amagi.tv/ts-ap-s1-n1/playlist/amg00426-littledotstudio-realwildnz-samsungnz/y1Y9GXNsbY2EwjZ42fFi_6ZZKNgLbIUqarRUh22mRgfR47aA_TWLeF2fAd5qGgoIA2HPEs40B8PHatkRdCBCE8_KySKdhhcKtcYMLDqrAWY1g3IJwHkKedypPQ2GNrowRTDgG2FbN8LsXKVoUtuAFItvStr7jCNgYl9cmENe47JK9aq3CxPYPfKsSk6RKFjmgxTIyRS-hNdGnxaCcfccm5T32tYT4MmrRZHlI_ZoIkBescISoN5UosCfezWdfyw0bz-EhqaOgrgbJTk63erZsHX6abrh6UWiVsltq06NPp4mmRyr8UejqPmwKqfGZqUpAxGEn8S8-iA39wCRxriNISnLtXwdNoDgtfx7GbfdskG6GTz6lFml_gQ4LdKeVZ7SiJb9uY5Cpuirrfu1MlhHbwgDyQjsyi2THtR2rMEEMhxjcO3LBYrWgh4Ha0HQ1AWUC03tksuizx43z1ceWMNpzRRQP5t6PyqlZdKyCEGlakqJPDb-GBKFQfe3ZbWE0_cJNrCRlhenIb_7WpymQppsOlgQur15DBICLoacE2daTspL4Nzd8jdYUJ6Q48qAAmhJaW0RZu3F6H-cgsVTbTXJQSltcVBa1jPfZ9sPXhNsrjrWvwJgihYrT7_13zzY5ANw15Kf0aJd1K6CqS0kk6zzXo0/92/848x480_1686360/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/InWild.png",InWild
+https://amg00861-terninternation-inwild-samsungau-3qrga.amagi.tv/playlist/amg00861-terninternation-inwild-samsungau/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Animal%20Planet.png",Animal Planet Latin America
+https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Animal%20Planet.png",Animal Planet
+http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Nature%20Time.png",Nature Time
+https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/ts-eu-w1-n2/playlist/amg00090-blueantllc-lovenature-au-samsungau/cb563d19736c6d8d84c23678d9f162ffa65928d80b6c852a6ab454876da64607d1e3b680fd358b785d9f01de6a1a0a080361cf12ce3407c3c76ad91174204213cfcac9229d86170ab5c60c2c3aab016635837209c0790a79dca93d0d8636ba304530e01b615b37c2ec5ca56852db80148b6f4adafb8c2360625f5c98435ee3b24aa4f6b05c11df68a6ac4a4e912658e68314c8c914b3d58546cf16d77ff945999af2da8714e0c9ab4591e523f66822405eb1c212a0de54a2c09f7b359d7f2c346f3f8486a68e82b81b25393addead9b075fa69bae1e945a256c96dab4e8d3e9e26991cabf147a3a8f9b02aa7c666a5290311849fc4bcfa2037f70091c6b88d2129cbb57c1d3680e0b5fc7b19b7ddb241ba193cfa9459a5fe04382dd29e559ed28896fdb98e42a6e8abadfbb53258476f0803c908ecca2d931ed476acc104321c6370edcb058ad6821e076b41d0d405940b4ded92cba2cf1e37cf571e58c369cd14503f9b7a3f2aa565d2b20841a56a4a893c36fe18128541f7b765b584d3f70936b0919617a721bffb5a9ca6429a6c3a5810babd790c12022e869c13675a4eca4be0dcddf23758509e90e3ca80026849696d1166edc5e87f9c82c5536d35c941296d71505ad633df67db0f5e136cae3ad6bf02608a162b4eb7f167bd3bd11b5d09e74af2d8cf49cf6ab72720b5e2b1695ef1/168/1280x720_3329040/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Love%20Nature.png",Love Nature
+https://mumbai-edge.smartplaytv.in/LoveNature/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Love%20Nature.png",Love Nature en Espanol
+https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Love%20Nature.png" tvg-id="LoveNature.ca@4KCzechia",Love Nature 4K Czechia
+http://88.212.15.50/live/test_love_nature_uhd_atktv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Stingray%20Naturescape.png",Stingray Naturescape
+https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883056
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Better%20Life%20Nature.png",Better Life Nature
+https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/National%20Geographic.png" tvg-id="NationalGeographicLatinAmerica.us@Panregional",National Geographic 1
+http://181.78.79.131:8000/play/a0pt
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/National%20Geographic.png" tvg-id="NationalGeographic.cz@SD",National Geographic 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://88.212.15.50/live/test_ngc/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/National%20Geographic.png" tvg-id="NationalGeographic.se@SD",National Geographic (1080p) 3
+http://edge02.cdn.omxx.net/live/se/se/nat_geo/nat_geo/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Nat%20Geo%20Wild.png" tvg-id="NationalGeographicWild.cz@SD",National Geographic Wild 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://88.212.15.50/live/test_ngw/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Nat%20Geo%20Wild.png" tvg-id="NationalGeographicWild.ro@SD",National Geographic Wild 2
+https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
+
+
+#EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional",National Geographic Latin America (1080p)1
+http://190.93.224.42/NAT-GEO/index.m3u8
+
+#EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional",National Geographic Latin America*
+http://181.78.79.131:8000/play/a0pt
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/BBC%20Earth.png",BBC Earth
+https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg00793-bbcstudios-bbcearthaall-vizious/cb563d19736c6d8d84c23678d9f162ffa65928d80b6c852a6ab454876da64607d1e3b680fd358b785d9f01de6a1a0a080361cf12ce3407c3c76ad91174204213cfcac9229d86170ab5c60c2c3aab016635837209c0790a79dca93d0d8636ba304530e01b615b37c2ec5ca56852db80148b6f4adafb8c2360625f5c98435ee3b24aa4fbe35d428c6ef5ac4a4e902f58e68314c8c914b385d6469d418f77a041cf9ba68a8516e0c9ab4591e523f66822405eb1c212a0de54a2c09f7b359d7f2c346f3f8486a68e82b81b25393addead9b075fa69bae1e945a256c96dab4e8d3e9e26991cabf147a3a8f9b02aa7c666a5290311849fc4bcfa2037f70091c6b88d2129cbb57c1d3680e0b5fc7b19b7ddb241ba193cfa9459a5fe04382dd29e559ed28896fdb98e42a6e8abadfbb53258476f0803c908ecca2d931ed476acc104321c6370edcb058ad6821e076b41d0d405940b4ded92cba2cf1e37cf571e58c369cd14503f9b7a3f2aa565d2b20841a56a4a893c36fe18128541f7b765b584d3f70936b0919617a721bffb5a9ca6429a6c3a5810babd790c12022e869c13675a4eca4be0dcddf23758509e90e3ca80026849696d1166edc5e87f9c82c5536d35c941296d71505ad633df67db0f5e136cae3ad6bf02608a162b4eb7f66dbd3b9f735e09e7266cef55c98e781028cff246023cad35/112/1280x720_3329040/index.m3u8
+
+#EXTINF:-1,BBC Arabic
+https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/t=3840/v=pv10/b=1604032/main.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/BBC%20NEWS.png",BBC News
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv13/b=2812032/main.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/BBC%20NEWS%20Persian.png",BBC Persian
+https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persian_tv/t=3840/v=pv13/b=2812032/main.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/BBC%20Drama.png",BBC Drama
+https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/480p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/BBC%20NEWS%20Pashto.png",BBC News Pashto
+https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_afghan_tv/t=3840/v=pv14/b=5070016/main.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/BBC%20NEWS.png" tvg-id="BBCNews.uk@UKHD",BBC News UK
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BBCTwo.uk@HD",BBC Two
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/China%20Travel.png",China Travel
+https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
+
+#EXTINF:-1,Travel TV
+https://streamer103.neterra.tv/travel/live.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Travel%20Mix.png",Travel Mix
+https://hls02ns.antenaplay.ro/hls/travel-mix-hd/index.m3u8
+
+#EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/TVS%20Travel.png",TVS Travel Network
+https://rpn.bozztv.com/gusa/gusa-tvstravel/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Jamaica%20Travel.png",Jamaica Travel Channel
+https://stream-207076.castr.net/651b2d8bde8119abf5dabf19/live_2e935360c78c11eea7a2615e1a7388f3/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Smithsonian%20Channel.png",Smithsonian Channel 1
+https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Smithsonian%20Channel.png",Smithsonian Channel 2
+https://jmp2.uk/plu-63a084934734f30007457b2c.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Smithsonian%20Channel.png",Smithsonian Channel 3
+https://jmp2.uk/plu-61fb9907b1b78d000717ed9f.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Smithsonian%20Channel.png",Smithsonian Channel 4
+https://jmp2.uk/plu-61fb988e032c0100077d5252.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Smithsonian%20Channel.png",Smithsonian Channel 5
+https://jmp2.uk/plu-5f21ea08007a49000762d349.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/DW%20Documentary.png",DW Documentary
+https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/stream04/streamPlaylist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/RT%20Documentary.png",RT Documentary
+https://rt-rtd.rttv.com/dvr/rtdoc/playlist_800Kb.m3u8
+
+#EXTINF:-1,Nasa TV
+https://stream.nasatv.com.mk/hls/nasatv_live.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Red%20Bull%20TV.png",Red Bull TV
+https://db34cc6127ac459db55cab5f97cd66b9.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-680-WORBAUENFAST-WHALETVPLUS/680/whaletvplus/hls/master/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/The%20Pet%20Collective.png",The Pet Collective
+https://8bcca9f4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVGhlUGV0Q29sbGVjdGl2ZV9ITFM/playlist.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Motorvision%2B.png",Motorvision+
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Canal%20Motor.png",Canal Motor
+https://digicom.hls.iptvdc.com/canalmotor/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Cars.TV.png",Cars.TV
+https://a-cdn.klowdtv.com/live2/carstv_720p/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Racer%20Select.png" tvg-id="RacerSelect.us@SD",RACER Select
+https://amg00378-mavtv-amg00378c3-sportstribal-emea-1325.playouts.now.amagi.tv/mavtv-smn-xm/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/SpeedVision.png",SPEEDVISION
+https://linear-1683.frequency.stream/mt/vizio/1683/hls/master/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/MTRSPT1.png",MTRSPT 1
+https://amg02873-kravemedia-mtrspt1-samsungnz-k70ln.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-samsungnz/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/RTL.png",RTL
+https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
+
+#EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/PowerNation.png" tvg-id="PowerNationTV.us@SD",PowerNation
+https://amg01258-raycomsports-powernationnz-samsungnz-q92ks.amagi.tv/playlist.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/ESPN.png" tvg-id="ESPN.br@SD",ESPN
+http://181.78.197.59:8000/play/a07z/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN2.us@SD" tvg-logo="https://i.imgur.com/00tsvjE.png" ,ESPN 2
+http://23.237.104.27:8080/USA_ESPN2/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN5LatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png" ,ESPN 5 Latin America
+http://181.78.12.119:16123/play/ch19/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN8.The.Ocho.us2" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png" ,ESPN 8
+https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
+
+#EXTINF:-1 tvg-id="ESPNDeportes.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/ESPN_Deportes.svg/960px-ESPN_Deportes.svg.png" ,ESPN Deportes 
+http://168.228.194.242:48002/play/a0of/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPNPremium.ar@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" ,ESPN Premium HD
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
+
+
+#EXTINF:-1 tvg-id="StarSportsKhel.in@SD",Star Sports
+http://103.175.73.12:8080/live/151/151_0.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/WeatherSpy.png",Weather Spy US
+https://beaece44.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1dlYXRoZXJTcHlfSExT/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/WeatherSpy.png",Weather Spy AU
+https://jukin-weatherspy-2-au.samsung.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/WeatherSpy.png",Weather Spy IN
+https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://github.com/aungthummu/MM-Free-To-Air-TV-Channels/blob/main/Channel%20Logo/Advanture%20Earth.png?raw=true",Adventure Earth
+https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
+
+#EXTINF:-1,DMAX
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Fishing%20%26%20Hunting.png" tvg-id="TheFishingHuntingChannel.hu@HD",The Fishing & Hunting Channel HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://88.212.7.14/live/fishing_hun/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Fishing%20TV.png" tvg-id="ItalianFishingTV.it@SD",Italian Fishing TV
+https://fms.premio.link/fishingtv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Sport%20Fishing%20TV.png" tvg-id="",Sport Fishing TV
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Xtrem%20Sports.png" tvg-id="",Xtrem Sports
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8
+
+#EXTINF:-1 tvg-logo="https://github.com/aungthummu/MM-Free-To-Air-TV-Channels/blob/main/Channel%20Logo/Chukker.png?raw=true" tvg-id="",Chukker
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3bd726a3-0d30-491d-b5e7-e1afb6e02112/manifest.m3u8
+https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3bd726a3-0d30-491d-b5e7-e1afb6e02112/master.m3u8?hdnts=st=1797865758~exp=1797887358~acl=!*/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3bd726a3-0d30-491d-b5e7-e1afb6e02112/*!/payload/yupptvott_5_-1_42fe2501-f0fd-4cee-1fbd-26479ee949c9_SG_178.83.89.90_yupptv_1_channel_6605_-1/*~data=yupptvott_5_-1_42fe2501-f0fd-4cee-1fbd-26479ee949c9_SG_178.83.89.90_yupptv_1_channel_6605_-1~hmac=88e5c2e930ef594594ff5d65cc53b87b81d44623a0784d76c95b79d44c624b80&ads.content_custom_3_param=yuppfastint&ads.ip=178.83.89.90&did=42fe2501-f0fd-4cee-1fbd-26479ee949c9&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=SPORTS&ads.content_custom_1_param=&ads.channel=6605&ads.channel_name=THECHUKKERCHANNEL&ads.language=ENG&content_custom_2_param=fusion-web&ads.user=0&ads.ua=Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/159.0.0.0Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Chrono.png" tvg-id="",Chrono
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d375ebca-9cd0-475e-ad4d-0cde6634de9c/manifest.m3u8
+
+#EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Hunt%20Fish%20TV.png" tvg-id="",Hunt Fish TV
+https://streams2.sofast.tv/sofastplayout/WiseM3U8_2/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Nautical%20Channel.png",Nautical Channel
-https://streams2.sofast.tv/vglive-sk-231198/index_3.m3u8
+https://squirrel.cdn.plenitas.pro/nautical-es/hls/index.m3u8
 
-#EXTINF:-1 tvg-id="NationalGeographic.hu@SD",National Geographic 3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/ngc_hun/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Nautical%20Channel.png",Nautical Channel
+https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/f2e7e4ed-1b9c-4404-9fc6-41d0d13880b7/index.m3u8?hdnts=st=1797865594~exp=1797887194~acl=!*/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/f2e7e4ed-1b9c-4404-9fc6-41d0d13880b7/*!/payload/yupptvott_5_-1_42fe2501-f0fd-4cee-1fbd-26479ee949c9_SG_178.83.89.90_yupptv_1_channel_7000_-1/*~data=yupptvott_5_-1_42fe2501-f0fd-4cee-1fbd-26479ee949c9_SG_178.83.89.90_yupptv_1_channel_7000_-1~hmac=719c3944d9bc1c1691711bbe92df91f78cbb4bbb97ec12c51ff456c31f34d3d9&ads.content_custom_3_param=yuppfastint&ads.ip=178.83.89.90&did=42fe2501-f0fd-4cee-1fbd-26479ee949c9&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=SPORTS&ads.content_custom_1_param=&ads.channel=7000&ads.channel_name=NauticalChannel&ads.language=ENG&content_custom_2_param=fusion-web&ads.user=0&ads.ua=Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/159.0.0.0Safari/537.36
 
-#EXTINF:-1 tvg-id="NationalGeographicWild.hu@SD",National Geographic Wild 1*
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/ngw_hun/index.m3u8
+
+#EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/AbsintheTV.png" tvg-id="",Absinthe TV
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/254b2fef-a3dd-4a6d-af18-38711e02e31c/manifest.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Yatching%20TV.png",Yachting TV
+https://streams2.sofast.tv/vglive-sk-461164/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Sky%20Sport%20Moto%20GP.png" tvg-id="SkySportMotoGP.it@SD",Sky Sport Moto GP
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8
+
+#EXTINF:-1,Food Network
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Gustotv.png",Gusto TV
+https://563f72af.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0d1c3RvVFZfSExT/playlist.m3u8
+
+
+
+#EXTINF:-1,
+
+
+#EXTINF:-1,
+
+
+#EXTINF:-1,
+
+
+#EXTINF:-1,
+
+
+#EXTINF:-1,
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
