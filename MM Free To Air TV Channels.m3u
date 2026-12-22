@@ -172,7 +172,6 @@ http://88.212.15.50/live/test_love_nature_uhd_atktv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Stingray%20Naturescape.png",Stingray Naturescape
 https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
-https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883056
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Better%20Life%20Nature.png",Better Life Nature
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
@@ -190,7 +189,7 @@ http://88.212.15.50/live/test_ngc/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/National%20Geographic.png" tvg-id="NationalGeographic.se@SD",National Geographic 3
 http://edge02.cdn.omxx.net/live/se/se/nat_geo/nat_geo/index.m3u8
 
-#EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional",National Geographic Latin America
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/National%20Geographic.png" tvg-id="NationalGeographicLatinAmerica.us@Panregional",National Geographic Latin America
 http://181.78.79.131:8000/play/a0pt
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Nat%20Geo%20Wild.png" tvg-id="NationalGeographicWild.cz@SD",National Geographic Wild
@@ -347,7 +346,6 @@ https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ee
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8
 
 #EXTINF:-1 tvg-logo="https://github.com/aungthummu/MM-Free-To-Air-TV-Channels/blob/main/Channel%20Logo/Chukker.png?raw=true" tvg-id="",Chukker
-https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3bd726a3-0d30-491d-b5e7-e1afb6e02112/manifest.m3u8
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3bd726a3-0d30-491d-b5e7-e1afb6e02112/master.m3u8?hdnts=st=1797865758~exp=1797887358~acl=!*/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3bd726a3-0d30-491d-b5e7-e1afb6e02112/*!/payload/yupptvott_5_-1_42fe2501-f0fd-4cee-1fbd-26479ee949c9_SG_178.83.89.90_yupptv_1_channel_6605_-1/*~data=yupptvott_5_-1_42fe2501-f0fd-4cee-1fbd-26479ee949c9_SG_178.83.89.90_yupptv_1_channel_6605_-1~hmac=88e5c2e930ef594594ff5d65cc53b87b81d44623a0784d76c95b79d44c624b80&ads.content_custom_3_param=yuppfastint&ads.ip=178.83.89.90&did=42fe2501-f0fd-4cee-1fbd-26479ee949c9&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=SPORTS&ads.content_custom_1_param=&ads.channel=6605&ads.channel_name=THECHUKKERCHANNEL&ads.language=ENG&content_custom_2_param=fusion-web&ads.user=0&ads.ua=Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/159.0.0.0Safari/537.36
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Chrono.png" tvg-id="",Chrono
@@ -356,10 +354,10 @@ https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d3
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Hunt%20Fish%20TV.png" tvg-id="",Hunt Fish TV
 https://streams2.sofast.tv/sofastplayout/WiseM3U8_2/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Nautical%20Channel.png",Nautical Channel
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Nautical%20Channel.png",Nautical Channel 1
 https://squirrel.cdn.plenitas.pro/nautical-es/hls/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Nautical%20Channel.png",Nautical Channel
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Nautical%20Channel.png",Nautical Channel 2
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/f2e7e4ed-1b9c-4404-9fc6-41d0d13880b7/index.m3u8?hdnts=st=1797865594~exp=1797887194~acl=!*/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/f2e7e4ed-1b9c-4404-9fc6-41d0d13880b7/*!/payload/yupptvott_5_-1_42fe2501-f0fd-4cee-1fbd-26479ee949c9_SG_178.83.89.90_yupptv_1_channel_7000_-1/*~data=yupptvott_5_-1_42fe2501-f0fd-4cee-1fbd-26479ee949c9_SG_178.83.89.90_yupptv_1_channel_7000_-1~hmac=719c3944d9bc1c1691711bbe92df91f78cbb4bbb97ec12c51ff456c31f34d3d9&ads.content_custom_3_param=yuppfastint&ads.ip=178.83.89.90&did=42fe2501-f0fd-4cee-1fbd-26479ee949c9&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=SPORTS&ads.content_custom_1_param=&ads.channel=7000&ads.channel_name=NauticalChannel&ads.language=ENG&content_custom_2_param=fusion-web&ads.user=0&ads.ua=Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/159.0.0.0Safari/537.36
 
 
