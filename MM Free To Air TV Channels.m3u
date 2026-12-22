@@ -83,13 +83,10 @@ https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
 
 #EXTINF:-1,History
 http://88.212.15.50/live/test_history/playlist.m3u8
-https://lds-timeline-plex.amagi.tv/playlist.m3u8
-https://streamer12.xploretv.si/__cl/cg:prod/__c/A1_SI_HISTORYHD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true
+
+#EXTINF:-1 tvg-logo="https://github.com/aungthummu/MM-Free-To-Air-TV-Channels/blob/main/Channel%20Logo/History2.png?raw=true",History Autentic
 https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8
 
-#EXTINF:-1 tvg-id="History.bg@SD",History
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
-http://213.91.179.28:8000/play/a0c1
 
 #EXTINF:-1 tvg-logo="https://github.com/aungthummu/MM-Free-To-Air-TV-Channels/blob/main/Channel%20Logo/History2.png?raw=true" tvg-id="History2.cz@SD",History2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -305,28 +302,8 @@ https://amg01258-raycomsports-powernationnz-samsungnz-q92ks.amagi.tv/playlist.m3
 
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/ESPN.png" tvg-id="ESPN.br@SD",ESPN
-http://181.78.197.59:8000/play/a07z/index.m3u8
-http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-
-
-
-
-
 #EXTINF:-1 tvg-id="ESPN2.us@SD" tvg-logo="https://i.imgur.com/00tsvjE.png" ,ESPN 2
 http://23.237.104.27:8080/USA_ESPN2/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN3.br@SD",ESPN 3 (1080p)
-http://190.83.2.182:8090/ESPN3/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN4.br@SD",ESPN 4 (1080p)
-http://181.78.197.59:8000/play/a07n/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN5LatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png" ,ESPN 5 Latin America
-http://181.78.12.119:16123/play/ch19/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN7LatinAmerica.us@SD",ESPN 7 Latin America (1080p)
-https://barinaslive1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8
 
 #EXTINF:-1 tvg-id="ESPN8.The.Ocho.us2" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png" ,ESPN 8
 https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
