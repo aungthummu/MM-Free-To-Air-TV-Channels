@@ -159,15 +159,12 @@ https://53ff3982.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheH
 https://amg00426-littledotstudio-realwildnz-samsungnz-wz0bm.amagi.tv/ts-ap-s1-n1/playlist/amg00426-littledotstudio-realwildnz-samsungnz/y1Y9GXNsbY2EwjZ42fFi_6ZZKNgLbIUqarRUh22mRgfR47aA_TWLeF2fAd5qGgoIA2HPEs40B8PHatkRdCBCE8_KySKdhhcKtcYMLDqrAWY1g3IJwHkKedypPQ2GNrowRTDgG2FbN8LsXKVoUtuAFItvStr7jCNgYl9cmENe47JK9aq3CxPYPfKsSk6RKFjmgxTIyRS-hNdGnxaCcfccm5T32tYT4MmrRZHlI_ZoIkBescISoN5UosCfezWdfyw0bz-EhqaOgrgbJTk63erZsHX6abrh6UWiVsltq06NPp4mmRyr8UejqPmwKqfGZqUpAxGEn8S8-iA39wCRxriNISnLtXwdNoDgtfx7GbfdskG6GTz6lFml_gQ4LdKeVZ7SiJb9uY5Cpuirrfu1MlhHbwgDyQjsyi2THtR2rMEEMhxjcO3LBYrWgh4Ha0HQ1AWUC03tksuizx43z1ceWMNpzRRQP5t6PyqlZdKyCEGlakqJPDb-GBKFQfe3ZbWE0_cJNrCRlhenIb_7WpymQppsOlgQur15DBICLoacE2daTspL4Nzd8jdYUJ6Q48qAAmhJaW0RZu3F6H-cgsVTbTXJQSltcVBa1jPfZ9sPXhNsrjrWvwJgihYrT7_13zzY5ANw15Kf0aJd1K6CqS0kk6zzXo0/92/848x480_1686360/index.m3u8
 
 #EXTINF:-1 tvg-id="RealWild.uk@SD",Real Wild (1080p)
-https://lds-realwild-samsungau.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="RealWild.uk@SD",Real Wild (1080p)
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-realwildnz-samsungnz/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RealWild.uk@SD",Real Wild (1080p)
 https://lds-realwild-vizio.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="",Wild Planet (1080p)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Wild%20Planet.png" tvg-id="",Wild Planet (1080p)
 https://d1h8whhtg5u7om.cloudfront.net/WildPlanet_GB.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/InWild.png",InWild
