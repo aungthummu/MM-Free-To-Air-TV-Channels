@@ -141,36 +141,24 @@ https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/pl
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/WildEarth.png",Wild Earth
-https://dqga3jatxofgx.cloudfront.net/WildEarth720.m3u8
-#EXTINF:-1 tvg-id="WildEarth.za@SD",WildEarth (1080p)
 https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/WildTV.png",Wild TV
-https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476/variant/22100056.m3u8
-
-#EXTINF:-1 tvg-id="WildTV.ca@SD",Wild TV (1080p)
 https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/TerraMater%20Wild.png",Terra Mater WILD
 https://53ff3982.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9UZXJyYU1hdGVyV2lsZF9ITFM/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Real%20Wild.png",Real Wild
-https://amg00426-littledotstudio-realwildnz-samsungnz-wz0bm.amagi.tv/ts-ap-s1-n1/playlist/amg00426-littledotstudio-realwildnz-samsungnz/y1Y9GXNsbY2EwjZ42fFi_6ZZKNgLbIUqarRUh22mRgfR47aA_TWLeF2fAd5qGgoIA2HPEs40B8PHatkRdCBCE8_KySKdhhcKtcYMLDqrAWY1g3IJwHkKedypPQ2GNrowRTDgG2FbN8LsXKVoUtuAFItvStr7jCNgYl9cmENe47JK9aq3CxPYPfKsSk6RKFjmgxTIyRS-hNdGnxaCcfccm5T32tYT4MmrRZHlI_ZoIkBescISoN5UosCfezWdfyw0bz-EhqaOgrgbJTk63erZsHX6abrh6UWiVsltq06NPp4mmRyr8UejqPmwKqfGZqUpAxGEn8S8-iA39wCRxriNISnLtXwdNoDgtfx7GbfdskG6GTz6lFml_gQ4LdKeVZ7SiJb9uY5Cpuirrfu1MlhHbwgDyQjsyi2THtR2rMEEMhxjcO3LBYrWgh4Ha0HQ1AWUC03tksuizx43z1ceWMNpzRRQP5t6PyqlZdKyCEGlakqJPDb-GBKFQfe3ZbWE0_cJNrCRlhenIb_7WpymQppsOlgQur15DBICLoacE2daTspL4Nzd8jdYUJ6Q48qAAmhJaW0RZu3F6H-cgsVTbTXJQSltcVBa1jPfZ9sPXhNsrjrWvwJgihYrT7_13zzY5ANw15Kf0aJd1K6CqS0kk6zzXo0/92/848x480_1686360/index.m3u8
-
-#EXTINF:-1 tvg-id="RealWild.uk@SD",Real Wild (1080p)
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-realwildnz-samsungnz/playlist.m3u8
 
-#EXTINF:-1 tvg-id="RealWild.uk@SD",Real Wild (1080p)
-https://lds-realwild-vizio.amagi.tv/playlist.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Wild%20Planet.png" tvg-id="",Wild Planet (1080p)
 https://d1h8whhtg5u7om.cloudfront.net/WildPlanet_GB.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/InWild.png",InWild
-https://amg00861-terninternation-inwild-samsungau-3qrga.amagi.tv/playlist/amg00861-terninternation-inwild-samsungau/playlist.m3u8
-
-#EXTINF:-1 tvg-id="INWILD.nl@SD",INWILD (1080p)
 https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/Animal%20Planet.png",Animal Planet
@@ -223,23 +211,10 @@ http://181.78.79.131:8000/play/a0pt
 http://88.212.15.50/live/test_ngw/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/BBC%20Earth.png",BBC Earth
-https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg00793-bbcstudios-bbcearthaall-vizious/cb563d19736c6d8d84c23678d9f162ffa65928d80b6c852a6ab454876da64607d1e3b680fd358b785d9f01de6a1a0a080361cf12ce3407c3c76ad91174204213cfcac9229d86170ab5c60c2c3aab016635837209c0790a79dca93d0d8636ba304530e01b615b37c2ec5ca56852db80148b6f4adafb8c2360625f5c98435ee3b24aa4fbe35d428c6ef5ac4a4e902f58e68314c8c914b385d6469d418f77a041cf9ba68a8516e0c9ab4591e523f66822405eb1c212a0de54a2c09f7b359d7f2c346f3f8486a68e82b81b25393addead9b075fa69bae1e945a256c96dab4e8d3e9e26991cabf147a3a8f9b02aa7c666a5290311849fc4bcfa2037f70091c6b88d2129cbb57c1d3680e0b5fc7b19b7ddb241ba193cfa9459a5fe04382dd29e559ed28896fdb98e42a6e8abadfbb53258476f0803c908ecca2d931ed476acc104321c6370edcb058ad6821e076b41d0d405940b4ded92cba2cf1e37cf571e58c369cd14503f9b7a3f2aa565d2b20841a56a4a893c36fe18128541f7b765b584d3f70936b0919617a721bffb5a9ca6429a6c3a5810babd790c12022e869c13675a4eca4be0dcddf23758509e90e3ca80026849696d1166edc5e87f9c82c5536d35c941296d71505ad633df67db0f5e136cae3ad6bf02608a162b4eb7f66dbd3b9f735e09e7266cef55c98e781028cff246023cad35/112/1280x720_3329040/index.m3u8
-
-#EXTINF:-1 tvg-id="BBCEarth.uk@US",BBC Earth (1080p)
-https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8
-
-#EXTINF:-1 tvg-id="BBCEarth.uk@US",BBC Earth (1080p)
 https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/BBC%20Earth.png",BBC Earth Hungary
 http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8
-http://88.212.7.14/live/bbce_hun/index.m3u8
-
-
-
-
-
-
-
-
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/aungthummu/MM-Free-To-Air-TV-Channels/refs/heads/main/Channel%20Logo/BBC%20Arabic.png",BBC Arabic
